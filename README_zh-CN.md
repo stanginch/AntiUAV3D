@@ -1,7 +1,7 @@
 <h1 align="center">AntiUAV3D · 面向真实场景的大规模单目三维无人机检测基准</h1>
 
 <p align="center">
-  <strong>论文已被 AAAI 2027 接收</strong><br>
+  <strong>论文已被 AAAI 2027 接收</strong> · <a href="https://arxiv.org/abs/2612.18553"><strong>论文（arXiv）</strong></a><br>
   <a href="README.md">English</a> | <strong>简体中文</strong>
 </p>
 

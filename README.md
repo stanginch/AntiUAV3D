@@ -1,7 +1,7 @@
 <h1 align="center">AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild</h1>
 
 <p align="center">
-  <strong>Accepted at AAAI 2027</strong><br>
+  <strong>Accepted at AAAI 2027</strong> · <a href="https://arxiv.org/abs/2612.18553"><strong>Paper (arXiv)</strong></a><br>
   <strong>English</strong> | <a href="README_zh-CN.md">简体中文</a>
 </p>
 
