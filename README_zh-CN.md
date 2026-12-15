@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://huggingface.co/datasets/stanginch/AntiUAV3D"><strong>下载数据集</strong></a> ·
   <a href="docs/antiuav3d-real/README_zh-CN.md"><strong>数据集指南</strong></a> ·
   <a href="#数据集演示">数据集演示</a> ·
   <a href="#monouav3d">方法</a> ·
@@ -74,7 +75,9 @@
 | 论文原版 | 103,077 | 25,770 | 25,633 | 154,480 |
 | 公开版 | 81,831 | 21,918 | 23,901 | 127,650 |
 
-**数据集下载链接即将公布。** [数据集指南](docs/antiuav3d-real/README_zh-CN.md)介绍了数据划分、目录结构和坐标系，并提供 Python 示例。
+**[从 Hugging Face 下载 AntiUAV3D-real](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
+
+[数据集指南](docs/antiuav3d-real/README_zh-CN.md)介绍了数据划分、目录结构和坐标系，并提供 Python 示例。
 
 ## MonoUAV3D
 

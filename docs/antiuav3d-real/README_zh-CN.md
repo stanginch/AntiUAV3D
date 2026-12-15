@@ -1,6 +1,6 @@
 # AntiUAV3D-real
 
-[English](README.md) | **简体中文** · [返回项目首页](../../README_zh-CN.md)
+[English](README.md) | **简体中文** · [返回项目首页](../../README_zh-CN.md) · **[从 Hugging Face 下载数据集](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
 
 **AntiUAV3D-real** 是 AAAI 2027 论文 *AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild* 中真实场景数据集的脱敏公开版。
 

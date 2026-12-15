@@ -1,6 +1,6 @@
 # AntiUAV3D-real
 
-**English** | [简体中文](README_zh-CN.md) · [Project overview](../../README.md)
+**English** | [简体中文](README_zh-CN.md) · [Project overview](../../README.md) · **[Download from Hugging Face](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
 
 **AntiUAV3D-real** is the anonymized public version of the real-world dataset introduced in *AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild* (AAAI 2027).
 

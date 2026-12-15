@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://huggingface.co/datasets/stanginch/AntiUAV3D"><strong>Download Dataset</strong></a> ·
   <a href="docs/antiuav3d-real/README.md"><strong>Dataset Guide</strong></a> ·
   <a href="#dataset-demo">Dataset Demo</a> ·
   <a href="#monouav3d">Method</a> ·
@@ -74,7 +75,9 @@ Each eight-second clip shows a **ground-truth 3D box** projected using the camer
 | Paper | 103,077 | 25,770 | 25,633 | 154,480 |
 | Public version | 81,831 | 21,918 | 23,901 | 127,650 |
 
-**[Dataset guide](docs/antiuav3d-real/README.md)** · **Download** — Coming soon. The guide covers the splits, file layout, coordinate systems, and a Python example.
+**[Download AntiUAV3D-real from Hugging Face](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
+
+The [dataset guide](docs/antiuav3d-real/README.md) covers the splits, file layout, and coordinate systems and includes a Python example.
 
 ## MonoUAV3D
 
