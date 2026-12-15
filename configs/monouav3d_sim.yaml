@@ -1,0 +1,108 @@
+# Pretrain on simulated data before fine-tuning on real data.
+random_seed: 444
+log_info: sim_pretrain
+ckpt: sim_pretrain
+
+dataset:
+  type: antiuav3d_sim
+  root_dir: data/antiuav3d-sim
+  train_split: 'train'
+  test_split: 'test'
+  batch_size: 10
+  max_objs: 150
+  aug_pd: True
+  aug_crop: True
+  random_flip: 0.5
+  random_crop: 0.5
+  random_mixup3d: 0.5
+  scale: 0.05
+  shift: 0.05
+
+  IM_SIZE: [1280,720]
+  IM_RESIZE: [1024, 512]
+  DATA_SPLIT: {
+    'train': train,
+    'test': test
+  }
+
+  SAMPLED_INTERVAL: {
+    'train': 1,
+    'test': 1
+  }
+
+  DiffLevel: 6
+  BrightnessRange: [0, 250]
+
+  UDS_METRIC:
+    DisMax: {'MAV': 100, 'EVTOL': 150, 'Helicopter': 300, 'All': 300}
+    DisMin: {'MAV': 0, 'EVTOL': 0, 'Helicopter': 0, 'All': 0}
+    MinPixel: 16
+    AP2D:
+      IoUThresh: {'MAV': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9], 'EVTOL': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9], 'Helicopter': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]}
+      RecallNum: 101
+    AP3D:
+      DisThresh: {'MAV': [1, 2, 4, 8],'EVTOL': [1.5, 3, 6, 12], 'Helicopter': [3, 6, 12, 24]}
+      RecallNum: 101
+    Dof6:
+      DisNormMax: {'MAV': 4, 'EVTOL': 6, 'Helicopter': 12, 'All': 12 }
+      OriNormMax: {'MAV': 45, 'EVTOL': 45, 'Helicopter': 45, 'All': 45}
+      SizeNormMax: {'MAV': 0.5, 'EVTOL': 0.5, 'Helicopter': 0.5, 'All': 0.5}
+
+model_name: 'monouav3d'
+model:
+  num_classes: 3
+
+  train_backbone: True
+  num_feature_levels: 4
+
+  num_depth_bins: 375
+  depth_min: 1e-3
+  depth_max: 500.0
+
+  enc_layers: 3
+  dec_layers: 3
+  hidden_dim: 256
+  dim_feedforward: 256
+  dropout: 0.1
+  nheads: 8
+  num_queries: 80
+  group_num: 11
+  enc_n_points: 4
+  dec_n_points: 4
+
+  cls_loss_coef: 1
+  focal_alpha: 0.25
+
+  bbox_loss_coef: 1
+  giou_loss_coef: 1
+  3dcenter_loss_coef: 1
+  dim_loss_coef: 1
+  angle_loss_coef: 1
+  depth_loss_coef: 1
+  depth_map_loss_coef: 1
+  region_loss_coef: 1
+
+  set_cost_class: 2
+  set_cost_bbox: 5
+  set_cost_giou: 2
+  set_cost_3dcenter: 10
+
+optimizer:
+  lr: 0.0002
+  wd: 0.0001
+
+lr_scheduler:
+  decay_rate: 0.5
+  decay_list: [10, 15, 25, 35]
+
+trainer:
+  max_epoch: 40
+  hierarchical_task_learning: True
+  htl_stat_epoch_nums: 3
+  htl_total_epochs: 40
+  save_frequency: 1
+  test_frequency: 1
+  save_path: 'outputs/'
+
+tester:
+  threshold: 0.1

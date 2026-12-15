@@ -1,0 +1,14 @@
+/data/
+/outputs/
+/*.pdf
+*.pth
+*.pt
+*.ckpt
+*.log*
+__pycache__/
+*.py[cod]
+*.so
+build/
+*.egg-info/
+.env
+.venv/

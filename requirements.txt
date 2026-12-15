@@ -1,0 +1,10 @@
+easydict
+matplotlib
+numpy
+opencv-python
+pandas
+Pillow
+PyYAML
+scipy
+tensorboardX
+tqdm

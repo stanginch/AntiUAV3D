@@ -1,0 +1,124 @@
+# Use --evaluate-only to evaluate on the held-out real test split.
+random_seed: 4443
+log_info: monouav3d_test
+ckpt: monouav3d_test
+
+dataset:
+  type: antiuav3d_real
+  root_dir: data/antiuav3d-real
+  train_split: trainval
+  test_split: test
+  batch_size: 16
+  max_objs: 10
+  aug_pd: True
+  aug_crop: True
+  random_flip: 0.5
+  random_crop: 0.5
+  random_mixup3d: 0.5
+  scale: 0.05
+  shift: 0.05
+
+  IM_SIZE: [1920,1080]
+  IM_RESIZE: [1024, 512]
+  DATA_SPLIT: {
+    'train': train,
+    'val': val,
+    'test': test,
+    'trainval': trainval
+  }
+
+  IMAGE_SPLIT:
+    train: trainval
+    val: trainval
+    test: test
+    trainval: trainval
+  SAMPLED_INTERVAL: {
+    'train': 1,
+    'val': 1,
+    'test': 1,
+    'trainval': 1
+  }
+
+  DiffLevel: 6
+
+  UDS_METRIC:
+    writelist: ['MAV']
+    DisMax: {'MAV': 300, 'EVTOL': 150, 'Helicopter': 300, 'All': 300}
+    DisMin: {'MAV': 0, 'EVTOL': 0, 'Helicopter': 0, 'All': 0}
+    MinPixel: 16
+    AP2D:
+      IoUThresh: {'MAV': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9], 'EVTOL': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9], 'Helicopter': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]}
+      RecallNum: 101
+    AP3D:
+      DisThresh: {'MAV': [1, 2, 4, 8],'EVTOL': [1.5, 3, 6, 12], 'Helicopter': [3, 6, 12, 24]}
+      RecallNum: 101
+    Dof6:
+      DisNormMax: {'MAV': 4, 'EVTOL': 6, 'Helicopter': 12, 'All': 12 }
+      OriNormMax: {'MAV': 45, 'EVTOL': 45, 'Helicopter': 45, 'All': 45}
+      SizeNormMax: {'MAV': 0.5, 'EVTOL': 0.5, 'Helicopter': 0.5, 'All': 0.5}
+
+model_name: 'monouav3d'
+model:
+  num_classes: 3
+
+  train_backbone: True
+  num_feature_levels: 4
+
+  num_depth_bins: 375
+  depth_min: 1e-3
+  depth_max: 300
+
+  enc_layers: 3
+  dec_layers: 3
+  hidden_dim: 256
+  dim_feedforward: 256
+  dropout: 0.1
+  nheads: 8
+  num_queries: 10
+  group_num: 11
+  enc_n_points: 4
+  dec_n_points: 4
+
+  cls_loss_coef: 2
+  focal_alpha: 0.25
+
+  bbox_loss_coef: 5
+  giou_loss_coef: 2
+  3dcenter_loss_coef: 10
+  dim_loss_coef: 1
+  angle_loss_coef: 1
+  depth_loss_coef: 1
+  z_geo_loss_coef: 1
+  H_rot_loss_coef: 1
+  depth_map_loss_coef: 1
+  region_loss_coef: 1
+  region_supervision_levels: 2
+  region_dice_weight: 1.0
+  region_focal_weight: 1.0
+  region_focal_alpha: 0.75
+  region_focal_gamma: 2.0
+
+  set_cost_class: 2
+  set_cost_bbox: 5
+  set_cost_giou: 2
+  set_cost_3dcenter: 10
+
+optimizer:
+  lr: 0.0002
+  wd: 0.0001
+
+lr_scheduler:
+  decay_rate: 0.5
+  decay_list: [15, 25, 35, 40]
+
+trainer:
+  max_epoch: 45
+  hierarchical_task_learning: true
+  htl_stat_epoch_nums: 5
+  htl_total_epochs: 45
+  save_frequency: 1
+  test_frequency: 1
+  save_path: 'outputs/'
+
+tester:
+  threshold: 0.1
