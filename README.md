@@ -76,6 +76,8 @@ Each eight-second clip shows a **ground-truth 3D box** projected using the camer
 | Paper | 103,077 | 25,770 | 25,633 | 154,480 |
 | Public version | 81,831 | 21,918 | 23,901 | 127,650 |
 
+> **The AntiUAV3D dataset is for non-commercial academic research only. Commercial use is prohibited.** [Dataset terms](docs/antiuav3d-real/LICENSE)
+
 **[Download AntiUAV3D-real from Hugging Face](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
 
 The [dataset guide](docs/antiuav3d-real/README.md) covers the splits, file layout, and coordinate systems and includes a Python example.
@@ -270,7 +272,7 @@ If you use AntiUAV3D or MonoUAV3D in your research, please cite our paper.
 
 The [AntiUAV3D license](LICENSE) permits use of our original code and configuration files **only for non-commercial academic research**. Commercial use is prohibited, including use for commercial product development or paid services.
 
-You may modify and share the code for the same research purpose. Include the license, retain the original notices, and identify your changes. Third-party components retain their own licenses. This code license does not cover the dataset or model checkpoints.
+You may modify and share the code for the same research purpose. Include the license, retain the original notices, and identify your changes. Third-party components retain their own licenses. The dataset has [separate terms of use](docs/antiuav3d-real/LICENSE). The code license does not cover model checkpoints.
 
 ## Acknowledgments
 

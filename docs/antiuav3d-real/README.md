@@ -2,6 +2,8 @@
 
 **English** | [简体中文](README_zh-CN.md) · [Project overview](../../README.md) · **[Download from Hugging Face](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
 
+> **The AntiUAV3D dataset is for non-commercial academic research only. Commercial use is prohibited.** This restriction covers images, annotations, and subsets of the dataset. You may not use them to train, fine-tune, or evaluate models for commercial purposes. [Dataset terms](LICENSE)
+
 **AntiUAV3D-real** is the anonymized public version of the real-world dataset introduced in *AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild* (AAAI 2027).
 
 The release contains **127,650 RGB frames** at **1920 × 1080** pixels. Each frame has one annotated UAV, a 2D box, an oriented 3D box, a track ID, and camera calibration. The benchmark evaluates one category, `MAV`. The fine-grained labels distinguish the DJI M4E (120,454 frames) and DJI M400 (7,196 frames).

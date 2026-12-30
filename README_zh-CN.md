@@ -76,6 +76,8 @@
 | 论文原版 | 103,077 | 25,770 | 25,633 | 154,480 |
 | 公开版 | 81,831 | 21,918 | 23,901 | 127,650 |
 
+> **AntiUAV3D 数据集仅限非商业学术研究使用，禁止任何商业用途。** [数据集使用条款](docs/antiuav3d-real/LICENSE)
+
 **[从 Hugging Face 下载 AntiUAV3D-real](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
 
 [数据集指南](docs/antiuav3d-real/README_zh-CN.md)介绍了数据划分、目录结构和坐标系，并提供 Python 示例。
@@ -270,7 +272,7 @@ python tools/train.py --config configs/monouav3d_real_val.yaml --ckpt real_finet
 
 根据 [AntiUAV3D 许可证](LICENSE)，本项目的原创代码和配置文件**仅限非商业学术研究使用**。禁止将其用于商业产品研发、收费服务等任何商业用途。
 
-在上述研究范围内，可以修改和分发代码。分发时须附上许可证，保留原有版权和署名声明，并注明所做的修改。第三方组件沿用各自的许可条款。本代码许可证不涵盖数据集或模型权重。
+在上述研究范围内，可以修改和分发代码。分发时须附上许可证，保留原有版权和署名声明，并注明所做的修改。第三方组件沿用各自的许可条款。数据集适用[独立的使用条款](docs/antiuav3d-real/LICENSE)。本代码许可证不涵盖模型权重。
 
 ## 致谢
 

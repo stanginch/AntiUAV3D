@@ -1,0 +1,14 @@
+AntiUAV3D Dataset Terms of Use
+
+The AntiUAV3D dataset is for non-commercial academic research only.
+Commercial use of any part of the dataset is prohibited.
+
+These terms apply to the images, annotations, camera calibration data,
+split files, and any subsets or modified copies of those materials.
+
+Prohibited uses include selling the data, incorporating it into commercial
+products or paid services, and using it to train, fine-tune, validate, or
+evaluate models for commercial purposes.
+
+These terms apply to the dataset. They do not grant rights to the project
+code or the separately distributed model checkpoints.

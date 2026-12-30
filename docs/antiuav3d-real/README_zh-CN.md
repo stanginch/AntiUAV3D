@@ -2,6 +2,8 @@
 
 [English](README.md) | **简体中文** · [返回项目首页](../../README_zh-CN.md) · **[从 Hugging Face 下载数据集](https://huggingface.co/datasets/stanginch/AntiUAV3D)**
 
+> **AntiUAV3D 数据集仅限非商业学术研究使用，禁止任何商业用途。** 该限制涵盖图像、标注及数据集的任何子集。禁止使用这些数据为商业目的训练、微调或评测模型。 [数据集使用条款](LICENSE)
+
 **AntiUAV3D-real** 是 AAAI 2027 论文 *AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild* 中真实场景数据集的脱敏公开版。
 
 公开版包含 **127,650 帧 RGB 图像**，分辨率为 **1920 × 1080**。每帧标注一架无人机，提供二维框、带朝向的三维框、轨迹 ID 和相机标定参数。评测时统一使用 `MAV` 类别，细粒度标签则区分 DJI M4E（120,454 帧）和 DJI M400（7,196 帧）。
