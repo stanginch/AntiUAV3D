@@ -1,0 +1,62 @@
+AntiUAV3D Non-Commercial Academic Research License
+Version 1.0
+
+1. Scope
+
+This license covers the original code and configuration files of AntiUAV3D
+and MonoUAV3D, including original modifications to third-party code, only to
+the extent that the respective copyright holders have authority to license
+those contributions (the "Software"). It applies to the Software in source
+and compiled form.
+
+An explicit separate license for a file or portion governs that material.
+Third-party code remains subject to its own terms even when it appears in
+the same file as the Software. This license does not restrict rights those
+terms grant. See the source notices and the licenses in third_party/.
+
+This license grants no rights to datasets, annotations, model weights,
+the paper, figures, or demonstration media.
+
+2. Permission for non-commercial academic research
+
+Subject to these terms, the copyright holders grant you a worldwide,
+non-exclusive, royalty-free license to use, copy, modify, and redistribute
+the Software solely for non-commercial academic research.
+
+Non-commercial academic research means scholarly investigation undertaken
+to advance knowledge without a commercial purpose. Examples include
+reproducing published experiments, benchmarking methods, and developing
+and evaluating research prototypes. You may publish your research findings.
+
+3. Commercial use is prohibited
+
+You may not use the Software, including modified versions, for any
+commercial purpose. This includes selling or licensing it for a fee,
+providing paid services with it, integrating it into a commercial product
+or service, or using it for internal business operations or research and
+development directed toward a commercial product or service.
+
+The purpose of the use determines whether it is permitted. Academic or
+nonprofit status alone does not authorize commercial use.
+
+4. Redistribution
+
+If you share the Software, with or without modifications, you must include
+this license, preserve the applicable copyright and attribution notices,
+and clearly identify any changes you made. The Software remains subject
+to this license in every copy. You may not offer recipients broader
+rights to the Software than you have received.
+
+5. Other rights
+
+The copyright holders reserve all rights not expressly granted here.
+Nothing in this license limits rights you have under applicable law
+independently of this license.
+
+6. Disclaimer
+
+To the extent permitted by applicable law, the Software is provided
+"as is", without warranties of any kind, including merchantability,
+fitness for a particular purpose, and non-infringement. To the same
+extent, the copyright holders disclaim liability for damages arising
+from use of the Software or inability to use it.

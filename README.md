@@ -20,7 +20,8 @@
   <a href="#main-results">Results</a> ·
   <a href="#checkpoints">Checkpoints</a> ·
   <a href="#getting-started">Get Started</a> ·
-  <a href="#citation">BibTeX</a>
+  <a href="#citation">BibTeX</a> ·
+  <a href="#code-license">Code License</a>
 </p>
 
 **AntiUAV3D** benchmarks how accurately a detector can recover a UAV's 3D position, size, and orientation from a single RGB image. The paper covers **154,480 real frames** and **600,000 simulated frames**. This repository contains the **MonoUAV3D** detector, training code, and evaluation tools.
@@ -264,6 +265,12 @@ If you use AntiUAV3D or MonoUAV3D in your research, please cite our paper.
   year      = {2027}
 }
 ```
+
+## Code license
+
+The [AntiUAV3D license](LICENSE) permits use of our original code and configuration files **only for non-commercial academic research**. Commercial use is prohibited, including use for commercial product development or paid services.
+
+You may modify and share the code for the same research purpose. Include the license, retain the original notices, and identify your changes. Third-party components retain their own licenses. This code license does not cover the dataset or model checkpoints.
 
 ## Acknowledgments
 
